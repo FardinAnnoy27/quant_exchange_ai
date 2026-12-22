@@ -1,0 +1,25 @@
+{
+  "feature_names": [
+    "obi_l1",
+    "obi_l3",
+    "obi_l6",
+    "obi_weighted",
+    "micro_div_ticks",
+    "spread_ticks",
+    "slope_diff",
+    "tfi_500ms",
+    "tfi_2000ms",
+    "mid_ret_250ms",
+    "mid_ret_1000ms",
+    "realized_vol_ticks"
+  ],
+  "step_ms": 50,
+  "horizon_ms": 400,
+  "label_tau_ticks": 2.0,
+  "train_episodes": 28,
+  "val_episodes": 8,
+  "test_episodes": 8,
+  "train_rows": 14756,
+  "val_rows": 4216,
+  "test_rows": 4215
+}

@@ -1,0 +1,22 @@
+[package]
+name = "quant_engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "quant_engine"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "bench_engine"
+path = "src/bin/bench_engine.rs"
+
+[features]
+default = []
+python = ["dep:pyo3", "pyo3/extension-module"]
+
+[dependencies]
+pyo3 = { version = "0.27", optional = true }
+
+[dev-dependencies]
+proptest = "1"

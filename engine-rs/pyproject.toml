@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "quant_engine"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Deterministic Rust CLOB matching engine with PyO3 bindings"
+
+[tool.maturin]
+features = ["python"]
+module-name = "quant_engine"

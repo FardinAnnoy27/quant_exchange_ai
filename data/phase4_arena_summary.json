@@ -1,0 +1,52 @@
+{
+  "scenario": "all",
+  "episode_count": 8,
+  "duration_ms": 20000,
+  "results": {
+    "onnx_ai": {
+      "tier": "onnx_ai",
+      "label": "AI (ONNX)",
+      "net_pnl": 58.265073,
+      "ex_rebate_pnl": 16.490000000000002,
+      "net_fees": -41.775073,
+      "max_dd": 111.523408,
+      "inv_rms": 16.761946383722425,
+      "max_inv": 64,
+      "fills": 654,
+      "maker_pct": 100.0,
+      "markout_500ms": -0.9374597369899077,
+      "sharpe_1s": 0.2856106415558302,
+      "halts": 0
+    },
+    "avellaneda_stoikov": {
+      "tier": "avellaneda_stoikov",
+      "label": "A-S MM",
+      "net_pnl": -71.29040699999999,
+      "ex_rebate_pnl": -124.35,
+      "net_fees": -53.059593,
+      "max_dd": 135.48629499999998,
+      "inv_rms": 20.81618090011398,
+      "max_inv": 79,
+      "fills": 818,
+      "maker_pct": 100.0,
+      "markout_500ms": -2.560846038384165,
+      "sharpe_1s": 0.17440683576746607,
+      "halts": 0
+    },
+    "naive": {
+      "tier": "naive",
+      "label": "NAIVE MM",
+      "net_pnl": 202.038814,
+      "ex_rebate_pnl": 128.8,
+      "net_fees": -73.238814,
+      "max_dd": 160.409504,
+      "inv_rms": 59.54716914887318,
+      "max_inv": 148,
+      "fills": 1141,
+      "maker_pct": 100.0,
+      "markout_500ms": -4.2290838320076265,
+      "sharpe_1s": 0.08635906827404796,
+      "halts": 0
+    }
+  }
+}

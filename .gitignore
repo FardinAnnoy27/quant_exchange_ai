@@ -1,0 +1,36 @@
+# Python / virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust build artifacts
+target/
+engine-rs/target/
+*.pdb
+
+# Local recordings, logs & UI screenshots
+data/live_recordings/*.csv
+snapshots/*.png
+*.wal
+*.log
+
+# Local live-retrained model artifacts (optional to exclude; base synthetic model stays tracked)
+models/obi_alpha_btc_live.onnx
+models/obi_alpha_btc_live_meta.json
+
+# Secrets & environment files (never commit!)
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
